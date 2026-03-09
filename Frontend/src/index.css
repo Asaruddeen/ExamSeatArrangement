@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.bg-image {
+  background-image: url('./assets/college-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.bg-image::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* Add this if you want to ensure the logo stays properly sized */
+.logo-container img {
+  max-height: 120px;
+  width: auto;
+  margin: 0 auto;
+}

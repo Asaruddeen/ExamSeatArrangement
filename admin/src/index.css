@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100;
+}
+
+/* Custom styles */
+.room-card {
+  @apply bg-white dark:bg-gray-800 rounded-lg shadow-md p-4 mb-4;
+}
+
+/* Animation for toggle */
+.toggle-checkbox:checked {
+  @apply right-0 border-green-400;
+  right: 0;
+  border-color: #68D391;
+}
+.toggle-checkbox:checked + .toggle-label {
+  @apply bg-green-400;
+  background-color: #68D391;
+}
