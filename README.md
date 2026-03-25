@@ -90,7 +90,7 @@ npm install
 
 Create a `.env` file in the backend directory:
 ```env
-MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/?retryWrites=true&w=majority
+MONGO_URI=mongodb://127.0.0.1:27017/ExamSeatArrangement
 PORT=5056
 FRONTEND_URL=http://localhost:5174
 NODE_ENV=development
